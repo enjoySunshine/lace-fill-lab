@@ -1,0 +1,7 @@
+{
+  "name": "lace-fill-lab",
+  "version": "7.0.0",
+  "license": "MIT",
+  "private": true,
+  "main": "lib/png.js"
+}
